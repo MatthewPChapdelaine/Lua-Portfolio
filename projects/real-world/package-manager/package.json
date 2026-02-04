@@ -1,0 +1,8 @@
+{
+  "name": "my-lua-project",
+  "version": "1.0.0",
+  "dependencies": [
+    {"name": "lapis", "constraint": "^1.8.0"},
+    {"name": "penlight", "constraint": "^1.13.0"}
+  ]
+}
